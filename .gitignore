@@ -1,0 +1,23 @@
+# Terraform
+.terraform
+terraform/.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.backup
+terraform.tfvars
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Data files
+data/raw/
+data/processed/
+data/reports/
+data/cost_optimizer.db
+
+# Docker
+postgres_data/
+clickhouse_data/
